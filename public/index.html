@@ -10,13 +10,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
-  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script><script src="app.js" defer></script><script src="gamification-widget.js" defer></script><script src="delivery-map.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script><script src="language.js" defer></script><script src="app.js" defer></script><script src="gamification-widget.js" defer></script><script src="delivery-map.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Главная Tez Tagam"><span class="brand-mark">T</span><span>tez<span class="brand-accent">tagam</span></span></a>
     <div class="delivery"><span class="pin">⌖</span><span><small>Доставка</small><strong>Алматы</strong></span><span class="chevron">⌄</span></div>
-    <div class="top-actions"><button class="icon-button" id="search-focus" aria-label="Найти блюдо">⌕</button><button class="track-button" id="track-order">Статус заказа</button><button class="track-button" id="account-open">Войти / Регистрация</button><a class="courier-link" href="courier.html">Войти курьеру ↗</a><button class="cart-button" id="open-cart"><span>🛍</span> Корзина <b id="cart-count">0</b></button></div>
+    <div class="top-actions"><label class="language-control"><span class="sr-only">Язык интерфейса</span><select data-language-switch aria-label="Язык интерфейса"><option value="ru">RU</option><option value="kk">ҚАЗ</option><option value="en">EN</option></select></label><button class="icon-button" id="search-focus" aria-label="Найти блюдо">⌕</button><button class="track-button" id="track-order">Статус заказа</button><button class="track-button" id="account-open">Войти / Регистрация</button><a class="courier-link" href="courier.html">Войти курьеру ↗</a><button class="cart-button" id="open-cart"><span>🛍</span> Корзина <b id="cart-count">0</b></button></div>
   </header>
   <main id="top">
     <section class="hero">
