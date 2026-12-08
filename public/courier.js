@@ -1,7 +1,6 @@
-const steps=['Received','Preparing','Ready for pickup','On the way','Delivered'];const ru={'Received':'Принят','Preparing':'Готовится','Ready for pickup':'Ожидает курьера','On the way':'В пути','Delivered':'Доставлен','Cancelled':'Отменён'};
+const tr=k=>window.t?window.t(k):k;const steps=['Received','Preparing','Ready for pickup','On the way','Delivered'];const ru={'Received':'Принят','Preparing':'Готовится','Ready for pickup':'Ожидает курьера','On the way':'В пути','Delivered':'Доставлен','Cancelled':'Отменён'};
 let token=localStorage.getItem('tezTagamCourierToken')||'';let courier=null;let available=[];let mine=[];let view='available';let poller=null;let toastTimer;
 const money=n=>'₸'+Number(n).toLocaleString('ru-RU');
-function safe(text){return String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 async function api(path,options={}){const response=await fetch(path,{headers:{'Content-Type':'application/json',...(token?{Authorization:`Bearer ${token}`}:{}) ,...(options.headers||{})},...options});const data=await response.json();if(!response.ok){if(response.status===401&&path!='/api/courier/login')logout(false);throw new Error(data.error||'Ошибка запроса')}return data}
 function showToast(message){const toast=document.querySelector('#toast');toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2400)}
 function setSignedIn(isSignedIn){document.querySelector('#courier-login').hidden=isSignedIn;document.querySelector('#courier-dashboard').hidden=!isSignedIn;clearInterval(poller);if(isSignedIn){poller=setInterval(loadOrders,15000);loadOrders();window.refreshGamification?.('courier')}}

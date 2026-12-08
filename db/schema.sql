@@ -98,3 +98,33 @@ CREATE INDEX IF NOT EXISTS orders_status_created_idx ON orders(status, created_a
 CREATE INDEX IF NOT EXISTS orders_courier_idx ON orders(courier_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS order_items_order_idx ON order_items(order_id);
 CREATE INDEX IF NOT EXISTS order_history_order_idx ON order_status_history(order_id, changed_at);
+
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS name_en TEXT;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS name_kk TEXT;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS cuisine_en TEXT;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS cuisine_kk TEXT;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS area_en TEXT;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS area_kk TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS name_en TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS name_kk TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS description_en TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS description_kk TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS category_key TEXT;
+ALTER TABLE dishes ADD COLUMN IF NOT EXISTS is_hidden BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE restaurants ADD COLUMN IF NOT EXISTS is_hidden BOOLEAN NOT NULL DEFAULT FALSE;
+
+CREATE TABLE IF NOT EXISTS admins (
+  id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL,
+  salt TEXT NOT NULL, password_hash TEXT NOT NULL, is_active BOOLEAN NOT NULL DEFAULT TRUE
+);
+CREATE TABLE IF NOT EXISTS restaurant_staff (
+  id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL,
+  salt TEXT NOT NULL, password_hash TEXT NOT NULL,
+  restaurant_id TEXT NOT NULL REFERENCES restaurants(id), is_active BOOLEAN NOT NULL DEFAULT TRUE
+);
+CREATE TABLE IF NOT EXISTS admin_audit_log (
+  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  admin_id TEXT REFERENCES admins(id) ON DELETE SET NULL,
+  action TEXT NOT NULL, entity TEXT NOT NULL, entity_id TEXT, created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+ALTER TABLE couriers ADD COLUMN IF NOT EXISTS is_active BOOLEAN NOT NULL DEFAULT TRUE;

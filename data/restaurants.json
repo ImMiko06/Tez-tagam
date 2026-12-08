@@ -10,7 +10,13 @@
     "tag": "Любимая классика",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/navat-aport-east",
     "logo": "https://imageproxy.wolt.com/assets/673207bd3df8a116fc65656d",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/616d54c26eff5c2468b0e65b/b1c68976-8638-11ef-ba81-e67572cd0d28_1df21344_3816_11ee_94a1_027e295e6ed1__________.jpg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/616d54c26eff5c2468b0e65b/b1c68976-8638-11ef-ba81-e67572cd0d28_1df21344_3816_11ee_94a1_027e295e6ed1__________.jpg",
+    "name_en": "NAVAT",
+    "name_kk": "NAVAT",
+    "cuisine_en": "Казахская и центральноазиатская",
+    "cuisine_kk": "Казахская и центральноазиатская",
+    "area_en": "Several Almaty districts",
+    "area_kk": "Алматының бірнеше ауданы"
   },
   {
     "id": "lagmankhan",
@@ -23,7 +29,13 @@
     "tag": "Популярный лагман",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/lagmankhan",
     "logo": "https://imageproxy.wolt.com/assets/67321487a94945236d40b737",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/5f51338e7ef7c02b94421f57/24d2fad4-5975-11eb-9797-aa8e9b60a497_dcs_0997.jpeg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/5f51338e7ef7c02b94421f57/24d2fad4-5975-11eb-9797-aa8e9b60a497_dcs_0997.jpeg",
+    "name_en": "LagmanKhan",
+    "name_kk": "LagmanKhan",
+    "cuisine_en": "Уйгурская и центральноазиатская",
+    "cuisine_kk": "Уйгурская и центральноазиатская",
+    "area_en": "ул. Макатаева, 73",
+    "area_kk": "ул. Макатаева, 73"
   },
   {
     "id": "qaganat",
@@ -36,7 +48,13 @@
     "tag": "На каждый день",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/qaganat-altynsarin",
     "logo": "https://imageproxy.wolt.com/assets/67332f828c35d92f799b6e50",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/shared/1a8648d8-ef5e-11ee-b1fc-cae2741df7e1________1_photoroom.jpg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/shared/1a8648d8-ef5e-11ee-b1fc-cae2741df7e1________1_photoroom.jpg",
+    "name_en": "Qaganat",
+    "name_kk": "Qaganat",
+    "cuisine_en": "Казахская домашняя кухня",
+    "cuisine_kk": "Казахская домашняя кухня",
+    "area_en": "Алматы, филиал на Аль-Фараби",
+    "area_kk": "Алматы, филиал на Аль-Фараби"
   },
   {
     "id": "dadiani",
@@ -49,7 +67,13 @@
     "tag": "Грузинская кухня",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/dadiani1",
     "logo": "https://imageproxy.wolt.com/assets/68778592b83d2657955c5caa",
-    "cover": "https://imageproxy.wolt.com/assets/686e8eaba575ad20a9441327"
+    "cover": "https://imageproxy.wolt.com/assets/686e8eaba575ad20a9441327",
+    "name_en": "Dadiani",
+    "name_kk": "Dadiani",
+    "cuisine_en": "Georgian cuisine",
+    "cuisine_kk": "Грузин асханасы",
+    "area_en": "Алматы",
+    "area_kk": "Алматы"
   },
   {
     "id": "akari",
@@ -62,7 +86,13 @@
     "tag": "Роллы и суши",
     "url": "https://akari.kz/",
     "logo": "https://akari.kz/api/images/634cbdff640c31efcd78951a1ca6e8ef.webp",
-    "cover": "https://akari.kz/api/images/c8480af8a621a9b1cee29dd5d6295940.webp"
+    "cover": "https://akari.kz/api/images/c8480af8a621a9b1cee29dd5d6295940.webp",
+    "name_en": "AKARI",
+    "name_kk": "AKARI",
+    "cuisine_en": "Japanese cuisine and sushi rolls",
+    "cuisine_kk": "Жапон асханасы мен роллдар",
+    "area_en": "пр. Серикбаева, 146/6",
+    "area_kk": "пр. Серикбаева, 146/6"
   },
   {
     "id": "mogogo",
@@ -75,7 +105,13 @@
     "tag": "Корейские хиты",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/mogogo",
     "logo": "https://imageproxy.wolt.com/assets/67335dc446fd66130c63e91b",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/66506869927c605af40d9bd0/8ceffc24-744b-11f1-8b98-b6ac37351700_3261377c_2d01_4683_8135_fcb73b68ebfd"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/66506869927c605af40d9bd0/8ceffc24-744b-11f1-8b98-b6ac37351700_3261377c_2d01_4683_8135_fcb73b68ebfd",
+    "name_en": "Mogo&Go",
+    "name_kk": "Mogo&Go",
+    "cuisine_en": "Korean cuisine",
+    "cuisine_kk": "Корей асханасы",
+    "area_en": "ул. Кунаева, 133",
+    "area_kk": "ул. Кунаева, 133"
   },
   {
     "id": "masterdoner",
@@ -88,7 +124,13 @@
     "tag": "Быстрый перекус",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/master-doner",
     "logo": "https://imageproxy.wolt.com/assets/67332fa942b21b5c7ee586fe",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/5e8f4db261f2c2816bb815f1/8e3e7756-9674-11ea-b2c1-0a58647f88ab_________.jpeg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/5e8f4db261f2c2816bb815f1/8e3e7756-9674-11ea-b2c1-0a58647f88ab_________.jpeg",
+    "name_en": "Master Doner",
+    "name_kk": "Master Doner",
+    "cuisine_en": "Doner and grilled food",
+    "cuisine_kk": "Дөнер және гриль тағамдары",
+    "area_en": "ул. Толе би, 64",
+    "area_kk": "ул. Толе би, 64"
   },
   {
     "id": "nut",
@@ -101,7 +143,13 @@
     "tag": "Сытные обеды",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/nut-yermensay",
     "logo": "https://imageproxy.wolt.com/assets/67fcfc1b1e0fb91e2d800b29",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/67052171b8d8e607f575e54a/417f0c08-d99b-11f0-8aa6-3613007b52dd_c710f6a43c6838761166c29ba2e684a7.jpeg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/67052171b8d8e607f575e54a/417f0c08-d99b-11f0-8aa6-3613007b52dd_c710f6a43c6838761166c29ba2e684a7.jpeg",
+    "name_en": "NUT",
+    "name_kk": "NUT",
+    "cuisine_en": "Uzbek and home-style cuisine",
+    "cuisine_kk": "Өзбек және үй тағамдары",
+    "area_en": "Баганашыл, Алматы",
+    "area_kk": "Баганашыл, Алматы"
   },
   {
     "id": "kfc",
@@ -114,7 +162,13 @@
     "tag": "Курица KFC",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/kfc-silk-way",
     "logo": "https://imageproxy.wolt.com/mes-image/467f4bed-d8e5-49a3-924c-5dc0f2abfb2e/30598f04-6555-46a6-9582-4f5d1ce94d0d",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/6299b38793d16121fd0f3a6b/ac66d2d2-a2c5-11f1-b5a3-82b85354f02b_20874wolt.png"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/6299b38793d16121fd0f3a6b/ac66d2d2-a2c5-11f1-b5a3-82b85354f02b_20874wolt.png",
+    "name_en": "KFC",
+    "name_kk": "KFC",
+    "cuisine_en": "Chicken and burgers",
+    "cuisine_kk": "Тауық тағамдары мен бургерлер",
+    "area_en": "Филиалы по Алматы",
+    "area_kk": "Филиалы по Алматы"
   },
   {
     "id": "burgerking",
@@ -127,7 +181,13 @@
     "tag": "Бургеры на огне",
     "url": "https://wolt.com/ru/kaz/almaty/restaurant/burger-king-adk/items/menucategory-4",
     "logo": "https://imageproxy.wolt.com/assets/68932feddd23bf4231966893",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/6138a036f5ba0c0dc18ff719/1020d13c-5f3d-11f1-a676-66e61bb38feb__d0_92_d0_be_d0_bf_d0_bf_d0_b5_d1_80.jpg"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/6138a036f5ba0c0dc18ff719/1020d13c-5f3d-11f1-a676-66e61bb38feb__d0_92_d0_be_d0_bf_d0_bf_d0_b5_d1_80.jpg",
+    "name_en": "Burger King",
+    "name_kk": "Burger King",
+    "cuisine_en": "Burgers and French fries",
+    "cuisine_kk": "Бургерлер мен фри картобы",
+    "area_en": "Филиалы по Алматы",
+    "area_kk": "Филиалы по Алматы"
   },
   {
     "id": "popeyes",
@@ -140,7 +200,13 @@
     "tag": "Пряная курица",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/popeyes-arbat",
     "logo": "https://imageproxy.wolt.com/assets/6809ea20a81a5d1b90e9d5aa",
-    "cover": "https://imageproxy.wolt.com/menu/menu-images/66367bcfaf903ef0623f5dd1/93abc854-fff7-11f0-b7e7-82611e73078c_1102013.png"
+    "cover": "https://imageproxy.wolt.com/menu/menu-images/66367bcfaf903ef0623f5dd1/93abc854-fff7-11f0-b7e7-82611e73078c_1102013.png",
+    "name_en": "POPEYES",
+    "name_kk": "POPEYES",
+    "cuisine_en": "Chicken sandwiches",
+    "cuisine_kk": "Тауық сэндвичтері",
+    "area_en": "Арбат, Алматы",
+    "area_kk": "Арбат, Алматы"
   },
   {
     "id": "wendys",
@@ -153,6 +219,12 @@
     "tag": "Бургеры и комбо",
     "url": "https://wolt.com/en/kaz/almaty/restaurant/wendys-almaty-mall",
     "logo": "https://imageproxy.wolt.com/assets/69d8ed1402d8a4c8d9752c80",
-    "cover": "https://imageproxy.wolt.com/assets/69d8ed1402d8a4c8d9752c80"
+    "cover": "https://imageproxy.wolt.com/assets/69d8ed1402d8a4c8d9752c80",
+    "name_en": "Wendy’s",
+    "name_kk": "Wendy’s",
+    "cuisine_en": "Burgers and sandwiches",
+    "cuisine_kk": "Бургерлер мен сэндвичтер",
+    "area_en": "Almaty Mall",
+    "area_kk": "Almaty Mall"
   }
 ]
