@@ -94,12 +94,12 @@ app.use(async (req, res) => {
 
     if (req.method === 'POST' && (pathname === '/api/admin/login' || pathname === '/api/staff/login')) {
       const body=await readBody(req); const email=clean(body.email,160).toLowerCase();
-      const lock=await db.getLoginLock(email);
-      if(lock?.locked_until && new Date(lock.locked_until).getTime()>Date.now()) return send(res,429,{error:'Слишком много попыток. Попробуйте через 15 минут.'});
-      const table=pathname.includes('/admin/')?'admins':'restaurant_staff'; const account=await db.findCredential(table,email);
+      const isAdmin=pathname==='/api/admin/login';
+      if(!isAdmin){const lock=await db.getLoginLock(email);if(lock?.locked_until && new Date(lock.locked_until).getTime()>Date.now()) return send(res,429,{error:'Слишком много попыток. Попробуйте через 15 минут.'});}
+      const table=isAdmin?'admins':'restaurant_staff'; const account=await db.findCredential(table,email);
       let valid=Boolean(account && account.isActive && typeof body.password==='string');
       if(valid){const candidate=crypto.scryptSync(body.password,account.salt,64);const expected=Buffer.from(account.passwordHash,'hex');valid=candidate.length===expected.length && crypto.timingSafeEqual(candidate,expected);}
-      if(!valid){const failed=await db.recordLoginFailure(email);return send(res,failed.locked_until?429:401,{error:failed.locked_until?'Слишком много попыток. Попробуйте через 15 минут.':'Неверная почта или пароль.'});}
+      if(!valid){if(isAdmin)return send(res,401,{error:'Неверная почта или пароль.'});const failed=await db.recordLoginFailure(email);return send(res,failed.locked_until?429:401,{error:failed.locked_until?'Слишком много попыток. Попробуйте через 15 минут.':'Неверная почта или пароль.'});}
       await db.clearLoginFailures(email); const role=table==='admins'?'admin':'restaurant';
       return send(res,200,{token:createToken(account.id,role),user:{id:account.id,name:account.name,email:account.email,restaurantId:account.restaurantId}});
     }
